@@ -1,151 +1,181 @@
 export const statsData = [
   {
     id: 1,
-    value: 82,
+    value: 75,
     suffix: '%',
-    label: 'of startups struggle to find AI talent'
+    label: 'of professionals worry AI will impact their job'
   },
   {
     id: 2,
-    value: 12,
-    suffix: ' weeks',
-    label: 'Average hiring cycle duration'
+    value: 2.5,
+    suffix: ' years',
+    label: 'Skills have a half-life'
   },
   {
     id: 3,
-    value: 80,
+    value: 40,
     suffix: '%',
-    label: 'Reduction in hiring time with Pods'
+    label: 'Higher salaries for AI-savvy professionals'
   }
 ];
 
-export const useCases = [
+export const masterclasses = [
   {
     id: 1,
-    title: 'AI Model Optimization Pod',
-    objective: 'Fine-tune and optimize existing ML models for production',
-    duration: '6-8 weeks',
-    outcome: 'Model inference speed improved by 3x, cost reduced by 40%'
+    label: 'LIVE',
+    time: 'Tomorrow, 7:00 PM IST',
+    title: 'Build Your First AI Agent in 90 Minutes',
+    description: 'Learn to build autonomous AI agents that work for you 24/7',
+    instructor: 'Rahul Sharma',
+    price: '₹99'
   },
   {
     id: 2,
-    title: 'Generative AI Product Pod',
-    objective: 'Build and deploy a custom GPT-powered application',
-    duration: '8-12 weeks',
-    outcome: 'Production-ready GenAI product with 10k+ active users'
+    label: 'SAT, 8PM',
+    time: 'Saturday, 8:00 PM IST',
+    title: 'ChatGPT to Revenue: Real Business Cases',
+    description: 'How professionals are monetizing AI skills in 2024',
+    instructor: 'Priya Mehta',
+    price: '₹99'
   },
   {
     id: 3,
-    title: 'Data Science Research Pod',
-    objective: 'Conduct exploratory analysis and build predictive models',
-    duration: '4-6 weeks',
-    outcome: 'Actionable insights with 85% prediction accuracy'
+    label: 'SUN, 6PM',
+    time: 'Sunday, 6:00 PM IST',
+    title: 'Career Switch to AI: 30-60-90 Day Plan',
+    description: 'Step-by-step transition roadmap for any background',
+    instructor: 'Arjun Patel',
+    price: '₹99'
+  }
+];
+
+export const programs = [
+  {
+    id: 1,
+    duration: '4-6 WEEKS',
+    title: 'AI Sprints',
+    description: 'Fast, focused skill-building',
+    features: ['ChatGPT Mastery', 'AI for Marketing', 'AI Agents Bootcamp'],
+    price: '₹9,999',
+    ctaText: 'Explore Sprints'
+  },
+  {
+    id: 2,
+    duration: '3-6 MONTHS',
+    title: 'Career Programs',
+    description: 'Complete career transformation',
+    features: ['AI Product Manager', 'AI Engineer', 'Gen AI Developer'],
+    price: '₹49,999',
+    ctaText: 'View Career Tracks'
+  },
+  {
+    id: 3,
+    duration: '6-12 MONTHS',
+    title: 'Flagship Programs',
+    description: 'Industry leadership track',
+    features: ['AI & ML Certification', 'Executive AI Program', 'Full Stack AI'],
+    price: '₹99,999',
+    ctaText: 'View Flagship'
+  }
+];
+
+export const articles = [
+  {
+    id: 1,
+    label: 'Featured • 8 min read',
+    title: "OpenAI's GPT-4.5: What It Means for Your Career",
+    description: 'Breaking down the latest model release and its real-world implications for professionals across industries...',
+    isFeatured: true
+  },
+  {
+    id: 2,
+    label: 'Video • 12 min',
+    title: '5 AI Tools I Use Daily',
+    description: 'Productivity stack revealed'
+  },
+  {
+    id: 3,
+    label: 'Guide • 5 min read',
+    title: 'Prompt Engineering 101',
+    description: 'Master the basics in minutes'
   },
   {
     id: 4,
-    title: 'Computer Vision Prototype Pod',
-    objective: 'Develop object detection and image classification system',
-    duration: '6-10 weeks',
-    outcome: 'Real-time CV system with 92% accuracy deployed'
+    label: 'News • 2 hours ago',
+    title: 'Google releases Gemini 2.0',
+    description: 'New capabilities announced'
+  },
+  {
+    id: 5,
+    label: 'Case Study • 10 min',
+    title: "How Sarah 3x'd her output",
+    description: 'Real productivity transformation'
   }
 ];
 
 export const testimonials = [
   {
     id: 1,
-    name: 'Sarah Chen',
-    role: 'Co-founder & CTO',
-    company: 'DataFlow AI',
-    quote: 'Simplilearn.ai helped us ship our ML pipeline in half the time. The Pod model is a game-changer for fast-moving startups.',
-    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2'
+    name: 'Ananya Reddy',
+    role: 'Marketing Manager → AI PM',
+    quote: 'The AIQ assessment changed my entire approach. Within 3 months, I transitioned to an AI Product Manager role with a 60% salary jump.',
+    rating: 5
   },
   {
     id: 2,
-    name: 'Marcus Johnson',
-    role: 'CEO',
-    company: 'VisionTech Labs',
-    quote: 'We needed a computer vision team yesterday. Simplilearn.ai delivered a fully functional pod in 48 hours. Exceptional quality.',
-    avatar: 'https://images.unsplash.com/photo-1560250097-0b93528c311a'
+    name: 'Vikram Shah',
+    role: 'Sales Professional → AI Consultant',
+    quote: "Started with a ₹99 masterclass, now I'm running my own AI consulting practice. The support is unmatched.",
+    rating: 5
   },
   {
     id: 3,
-    name: 'Priya Sharma',
-    role: 'Head of Product',
-    company: 'Neural Innovations',
-    quote: 'The flexibility to scale up or down without HR overhead is exactly what we needed. Simplilearn.ai pods integrate seamlessly.',
-    avatar: 'https://images.unsplash.com/photo-1611432579402-7037e3e2c1e4'
+    name: 'Meera Kapoor',
+    role: 'Developer → Gen AI Engineer',
+    quote: 'From feeling lost about AI to building production LLM systems in 4 months. This is career education done right.',
+    rating: 5
   }
 ];
 
-export const experts = [
+export const communityStats = [
+  { id: 1, value: '50K+', label: 'Active Learners' },
+  { id: 2, value: '200+', label: 'Live Sessions/Month' },
+  { id: 3, value: '4.8', label: 'Average Rating' },
+  { id: 4, value: '85%', label: 'Career Impact Rate' }
+];
+
+export const careerShiftFeatures = [
   {
     id: 1,
-    name: 'Dr. Alex Rivera',
-    title: 'Senior Data Scientist',
-    experience: '8+ years',
-    specialties: ['Deep Learning', 'NLP', 'Time Series'],
-    avatar: 'https://images.unsplash.com/photo-1560250097-0b93528c311a'
+    title: 'Career Anxiety',
+    description: "75% of professionals worry AI will impact their job. The question isn't if, but when and how."
   },
   {
     id: 2,
-    name: 'Emily Zhang',
-    title: 'ML Engineer',
-    experience: '6+ years',
-    specialties: ['Model Deployment', 'MLOps', 'PyTorch'],
-    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2'
+    title: 'Rapid Disruption',
+    description: 'AI tools are replacing tasks and automating jobs. Skills have a half-life of 2.5 years.'
   },
   {
     id: 3,
-    name: 'James Okonkwo',
-    title: 'AI Research Lead',
-    experience: '10+ years',
-    specialties: ['Computer Vision', 'Reinforcement Learning', 'LLMs'],
-    avatar: 'https://images.unsplash.com/photo-1611432579402-7037e3e2c1e4'
-  },
-  {
-    id: 4,
-    name: 'Sofia Martinez',
-    title: 'MLOps Architect',
-    experience: '7+ years',
-    specialties: ['Cloud Infrastructure', 'CI/CD', 'Kubernetes'],
-    avatar: 'https://via.placeholder.com/200x200/00FFD1/000000?text=SM'
+    title: 'Exponential Opportunity',
+    description: 'Early adopters are 10x more productive. AI-savvy professionals command 40% higher salaries.'
   }
 ];
 
-export const clientLogos = [
-  { id: 1, name: 'DataFlow AI', logo: 'DF' },
-  { id: 2, name: 'VisionTech Labs', logo: 'VT' },
-  { id: 3, name: 'Neural Innovations', logo: 'NI' },
-  { id: 4, name: 'Quantum ML', logo: 'QM' },
-  { id: 5, name: 'AI Dynamics', logo: 'AD' },
-  { id: 6, name: 'Cognitive Systems', logo: 'CS' },
-  { id: 7, name: 'Smart Analytics', logo: 'SA' },
-  { id: 8, name: 'AutoML Inc', logo: 'AM' }
-];
-
-export const podSteps = [
+export const aiqFeatures = [
   {
     id: 1,
-    number: '01',
-    title: 'Define Your AI Project',
-    description: 'Share your goals, timeline, and technical requirements with us'
+    title: '12-minute assessment',
+    description: 'Real-world scenarios, not theory'
   },
   {
     id: 2,
-    number: '02',
-    title: 'Deploy a Ready Pod',
-    description: 'Choose from Data, ML, GenAI, or Full-stack AI pods'
+    title: 'Personalized AIQ score',
+    description: 'With detailed breakdown by skill area'
   },
   {
     id: 3,
-    number: '03',
-    title: 'Execute & Deliver',
-    description: 'Your dedicated pod works alongside your team to ship results'
-  },
-  {
-    id: 4,
-    number: '04',
-    title: 'Scale or Release',
-    description: 'No firing, no overhead — just flexible, on-demand expertise'
+    title: 'Custom learning path',
+    description: 'Tailored recommendations for your career'
   }
 ];

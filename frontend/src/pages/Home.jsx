@@ -1,17 +1,19 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Spline from '@splinetool/react-spline';
-import { ChevronRight, Zap, Users, Target, Award, Mail, Linkedin, Twitter, CheckCircle2, ArrowRight } from 'lucide-react';
-import { statsData, useCases, testimonials, experts, clientLogos, podSteps } from '../mock';
+import { ChevronRight, Zap, BookOpen, Users, TrendingUp, AlertCircle, Rocket, Star, CheckCircle2 } from 'lucide-react';
+import { 
+  statsData, 
+  masterclasses, 
+  programs, 
+  articles, 
+  testimonials, 
+  communityStats,
+  careerShiftFeatures,
+  aiqFeatures
+} from '../mock';
 import '../styles/Home.css';
 
 const Home = () => {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    company: '',
-    projectType: '',
-    duration: ''
-  });
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
   const [animatedStats, setAnimatedStats] = useState([0, 0, 0]);
   const statsRef = useRef(null);
@@ -42,7 +44,7 @@ const Home = () => {
               }
               setAnimatedStats((prev) => {
                 const newStats = [...prev];
-                newStats[index] = Math.floor(current);
+                newStats[index] = current;
                 return newStats;
               });
             }, 30);
@@ -59,25 +61,8 @@ const Home = () => {
     return () => observer.disconnect();
   }, [hasAnimated]);
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log('Form submitted (mock):', formData);
-    alert('Thank you! Your request has been received (mock submission).');
-    setFormData({
-      name: '',
-      email: '',
-      company: '',
-      projectType: '',
-      duration: ''
-    });
-  };
-
-  const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
-
-  const scrollToContact = () => {
-    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+  const scrollToSection = (id) => {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
   };
 
   return (
@@ -90,13 +75,13 @@ const Home = () => {
             <span className="logo-text">Simplilearn.ai</span>
           </div>
           <nav className="dark-nav">
-            <a href="#about" className="dark-nav-link">About</a>
-            <a href="#services" className="dark-nav-link">Services</a>
-            <a href="#experts" className="dark-nav-link">Experts</a>
-            <a href="#contact" className="dark-nav-link">Contact</a>
-            <button className="btn-primary" onClick={scrollToContact}>
-              Request a Pod
-              <ArrowRight size={20} />
+            <a href="#aiq" className="dark-nav-link">AIQ Assessment</a>
+            <a href="#masterclasses" className="dark-nav-link">Masterclasses</a>
+            <a href="#programs" className="dark-nav-link">Programs</a>
+            <a href="#community" className="dark-nav-link">Community</a>
+            <button className="btn-primary" onClick={() => scrollToSection('aiq')}>
+              Measure Your AIQ
+              <ChevronRight size={20} />
             </button>
           </nav>
         </div>
@@ -107,20 +92,20 @@ const Home = () => {
         <div className="hero-grid">
           <div className="hero-content">
             <h1 className="hero-title">
-              Build Your AI Dream Team.
-              <span className="hero-title-accent"> Instantly.</span>
+              Make Your Career
+              <span className="hero-title-accent"> AI-Proof</span>
             </h1>
             <p className="hero-subtitle">
-              Simplilearn.ai empowers tech startups with on-demand AI pods — pre-built expert teams ready to execute, innovate, and scale.
+              AI won't replace you. Someone using AI will. Transform your career for the intelligence era with personalized assessments, live masterclasses, and expert guidance.
             </p>
             <div className="hero-cta">
-              <button className="btn-primary" onClick={scrollToContact}>
-                Request a Pod
+              <button className="btn-primary" onClick={() => scrollToSection('aiq')}>
+                Measure Your AIQ
                 <ChevronRight size={20} />
               </button>
-              <button className="btn-secondary">
-                Book a Discovery Call
-                <ArrowRight size={20} />
+              <button className="btn-secondary" onClick={() => scrollToSection('masterclasses')}>
+                Join Live Masterclass • ₹99
+                <ChevronRight size={20} />
               </button>
             </div>
           </div>
@@ -133,124 +118,173 @@ const Home = () => {
         <div className="hero-background"></div>
       </section>
 
-      {/* About Section */}
-      <section id="about" className="about-section">
+      {/* Career Shift Section */}
+      <section className="career-shift-section">
         <div className="section-container">
-          <div className="about-grid">
-            <div className="about-content">
-              <h2 className="section-title">Pods of Intelligence</h2>
-              <p className="body-large">
-                We simplify AI hiring for startups. No more sourcing, recruitment, or HR hassles — just plug in a team that's ready to deliver.
-              </p>
-              <p className="body-medium">
-                Founded by AI industry veterans, Simplilearn.ai bridges the gap between fast-moving startups and world-class AI expertise. Our Pod-as-a-Service model lets you scale teams instantly without the overhead.
-              </p>
-              <div className="about-features">
-                <div className="feature-item">
-                  <CheckCircle2 className="feature-icon" size={24} />
-                  <span>Zero Hiring Overhead</span>
-                </div>
-                <div className="feature-item">
-                  <CheckCircle2 className="feature-icon" size={24} />
-                  <span>Deploy in 48 Hours</span>
-                </div>
-                <div className="feature-item">
-                  <CheckCircle2 className="feature-icon" size={24} />
-                  <span>Scale On-Demand</span>
-                </div>
-              </div>
-            </div>
-            <div className="about-image">
-              <img src="https://images.unsplash.com/photo-1645839078449-124db8a049fd" alt="AI Network" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Stats Section */}
-      <section className="stats-section" ref={statsRef}>
-        <div className="section-container">
-          <h2 className="section-title centered">The AI Talent Gap Is Real.</h2>
-          <div className="stats-grid">
-            {statsData.map((stat, index) => (
-              <div key={stat.id} className="stat-card">
-                <div className="stat-value">
-                  {animatedStats[index]}{stat.suffix}
-                </div>
-                <div className="stat-label">{stat.label}</div>
+          <h2 className="section-title centered">The Career Shift is Already Happening</h2>
+          <p className="section-subtitle">
+            AI isn't coming. It's here. And it's reshaping every role, every industry, every career path.
+          </p>
+          <div className="features-grid">
+            {careerShiftFeatures.map((feature) => (
+              <div key={feature.id} className="feature-card">
+                <AlertCircle size={40} className="feature-icon" />
+                <h3 className="feature-title">{feature.title}</h3>
+                <p className="feature-description">{feature.description}</p>
               </div>
             ))}
           </div>
+          <div className="choice-section">
+            <p className="choice-heading">The choice is simple:</p>
+            <p className="choice-text">Be disrupted by AI, or be amplified by it.</p>
+          </div>
         </div>
       </section>
 
-      {/* Pods as a Service Section */}
-      <section id="services" className="pods-section">
+      {/* AIQ Assessment Section */}
+      <section id="aiq" className="aiq-section">
         <div className="section-container">
-          <h2 className="section-title centered">Pods of Intelligence. Built for Your Goals.</h2>
-          <p className="section-subtitle">Deploy AI expertise in 4 simple steps</p>
-          <div className="pods-flow">
-            {podSteps.map((step, index) => (
-              <div key={step.id} className="pod-step">
-                <div className="step-number">{step.number}</div>
-                <h3 className="step-title">{step.title}</h3>
-                <p className="step-description">{step.description}</p>
-                {index < podSteps.length - 1 && (
-                  <ArrowRight className="step-arrow" size={32} />
+          <div className="aiq-grid">
+            <div className="aiq-content">
+              <div className="aiq-badge">AI Readiness Score</div>
+              <h2 className="section-title">What's Your AIQ?</h2>
+              <p className="body-large">
+                A personalized assessment that measures your AI readiness across 5 dimensions: technical fluency, strategic thinking, adaptability, creativity, and execution.
+              </p>
+              <div className="aiq-features">
+                {aiqFeatures.map((feature) => (
+                  <div key={feature.id} className="aiq-feature-item">
+                    <CheckCircle2 className="feature-check-icon" size={24} />
+                    <div>
+                      <div className="feature-item-title">{feature.title}</div>
+                      <div className="feature-item-desc">{feature.description}</div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <button className="btn-primary">
+                Start Your AIQ Assessment
+                <ChevronRight size={20} />
+              </button>
+            </div>
+            <div className="aiq-visual">
+              <div className="aiq-demo">
+                <div className="demo-header">
+                  <span>Question 3 of 12</span>
+                  <div className="aiq-score">
+                    <span className="score-number">87</span>
+                    <span className="score-label">Your AIQ</span>
+                  </div>
+                </div>
+                <div className="demo-question">
+                  <h3>Your team needs to summarize 500 customer reviews. What's your approach?</h3>
+                  <div className="demo-options">
+                    <div className="option">Manually read and categorize them</div>
+                    <div className="option selected">Use AI to extract themes, then validate insights</div>
+                    <div className="option">Use Excel to filter keywords</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Masterclasses Section */}
+      <section id="masterclasses" className="masterclasses-section">
+        <div className="section-container">
+          <h2 className="section-title centered">Experience AI Live</h2>
+          <p className="section-subtitle">
+            2-hour immersive sessions with industry leaders. Build, learn, and ask questions in real-time.
+          </p>
+          <div className="masterclasses-grid">
+            {masterclasses.map((masterclass) => (
+              <div key={masterclass.id} className="masterclass-card">
+                <div className="masterclass-badge">{masterclass.label}</div>
+                <div className="masterclass-time">{masterclass.time}</div>
+                <h3 className="masterclass-title">{masterclass.title}</h3>
+                <p className="masterclass-description">{masterclass.description}</p>
+                <div className="masterclass-instructor">By {masterclass.instructor}</div>
+                <div className="masterclass-footer">
+                  <span className="masterclass-price">{masterclass.price}</span>
+                  <button className="btn-secondary">Register Now</button>
+                </div>
+              </div>
+            ))}
+          </div>
+          <button className="btn-primary centered-btn">View All Masterclasses</button>
+        </div>
+      </section>
+
+      {/* Programs Section */}
+      <section id="programs" className="programs-section">
+        <div className="section-container">
+          <h2 className="section-title centered">From Learning to Career Impact</h2>
+          <p className="section-subtitle">
+            Choose your path: quick wins, career transformation, or industry leadership.
+          </p>
+          <div className="programs-grid">
+            {programs.map((program) => (
+              <div key={program.id} className="program-card">
+                <div className="program-duration">{program.duration}</div>
+                <h3 className="program-title">{program.title}</h3>
+                <p className="program-description">{program.description}</p>
+                <ul className="program-features">
+                  {program.features.map((feature, index) => (
+                    <li key={index}>{feature}</li>
+                  ))}
+                </ul>
+                <div className="program-footer">
+                  <div className="program-price">Starting at {program.price}</div>
+                  <button className="btn-secondary">{program.ctaText}</button>
+                </div>
+              </div>
+            ))}
+          </div>
+          <button className="btn-primary centered-btn">Compare all programs</button>
+        </div>
+      </section>
+
+      {/* Articles Section */}
+      <section className="articles-section">
+        <div className="section-container">
+          <h2 className="section-title centered">Stay Ahead of The AI Curve</h2>
+          <p className="section-subtitle">
+            Daily insights, expert perspectives, and breaking news curated for career builders.
+          </p>
+          <div className="articles-grid">
+            {articles.map((article) => (
+              <div key={article.id} className={`article-card ${article.isFeatured ? 'featured' : ''}`}>
+                <div className="article-label">{article.label}</div>
+                <h3 className="article-title">{article.title}</h3>
+                <p className="article-description">{article.description}</p>
+                {article.isFeatured && (
+                  <button className="btn-secondary">Read full article</button>
                 )}
               </div>
             ))}
           </div>
-          <div className="pods-benefits">
-            <div className="benefit-card">
-              <Target size={40} />
-              <h3>Flexibility</h3>
-              <p>Scale teams up or down based on project needs</p>
-            </div>
-            <div className="benefit-card">
-              <Zap size={40} />
-              <h3>Speed</h3>
-              <p>Deploy expert pods in 48 hours, not 12 weeks</p>
-            </div>
-            <div className="benefit-card">
-              <Users size={40} />
-              <h3>Zero HR Load</h3>
-              <p>No hiring, firing, or management overhead</p>
-            </div>
-          </div>
+          <button className="btn-primary centered-btn">Explore Learning Hub</button>
         </div>
       </section>
 
-      {/* Use Cases Section */}
-      <section className="use-cases-section">
+      {/* Community Section */}
+      <section id="community" className="community-section">
         <div className="section-container">
-          <h2 className="section-title centered">Real-World Solutions</h2>
-          <div className="use-cases-grid">
-            {useCases.map((useCase) => (
-              <div key={useCase.id} className="use-case-card">
-                <h3 className="use-case-title">{useCase.title}</h3>
-                <div className="use-case-detail">
-                  <span className="detail-label">Objective:</span>
-                  <p className="detail-text">{useCase.objective}</p>
-                </div>
-                <div className="use-case-detail">
-                  <span className="detail-label">Duration:</span>
-                  <p className="detail-text">{useCase.duration}</p>
-                </div>
-                <div className="use-case-detail">
-                  <span className="detail-label">Outcome:</span>
-                  <p className="detail-text">{useCase.outcome}</p>
-                </div>
+          <h2 className="section-title centered">Join 50,000+ Professionals Building Together</h2>
+          <p className="section-subtitle">
+            Real people, real transformations, real careers being built in the AI era.
+          </p>
+          
+          <div className="community-stats-grid">
+            {communityStats.map((stat) => (
+              <div key={stat.id} className="community-stat-card">
+                <div className="stat-value">{stat.value}</div>
+                <div className="stat-label">{stat.label}</div>
               </div>
             ))}
           </div>
-        </div>
-      </section>
 
-      {/* Testimonials Section */}
-      <section className="testimonials-section">
-        <div className="section-container">
-          <h2 className="section-title centered">Trusted by Innovators</h2>
           <div className="testimonial-carousel">
             {testimonials.map((testimonial, index) => (
               <div
@@ -258,14 +292,15 @@ const Home = () => {
                 className={`testimonial-card ${index === currentTestimonial ? 'active' : ''}`}
               >
                 <div className="testimonial-content">
+                  <div className="testimonial-rating">
+                    {[...Array(testimonial.rating)].map((_, i) => (
+                      <Star key={i} size={20} fill="#00FFD1" color="#00FFD1" />
+                    ))}
+                  </div>
                   <p className="testimonial-quote">"{testimonial.quote}"</p>
                   <div className="testimonial-author">
-                    <img src={testimonial.avatar} alt={testimonial.name} className="author-avatar" />
-                    <div className="author-info">
-                      <div className="author-name">{testimonial.name}</div>
-                      <div className="author-role">{testimonial.role}</div>
-                      <div className="author-company">{testimonial.company}</div>
-                    </div>
+                    <div className="author-name">{testimonial.name}</div>
+                    <div className="author-role">{testimonial.role}</div>
                   </div>
                 </div>
               </div>
@@ -283,136 +318,30 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Experts Section */}
-      <section id="experts" className="experts-section">
+      {/* CTA Section */}
+      <section className="cta-section">
         <div className="section-container">
-          <h2 className="section-title centered">Meet the Brains Behind the Pods</h2>
-          <div className="experts-grid">
-            {experts.map((expert) => (
-              <div key={expert.id} className="expert-card">
-                <img src={expert.avatar} alt={expert.name} className="expert-avatar" />
-                <h3 className="expert-name">{expert.name}</h3>
-                <div className="expert-title">{expert.title}</div>
-                <div className="expert-experience">{expert.experience}</div>
-                <div className="expert-specialties">
-                  {expert.specialties.map((specialty, index) => (
-                    <span key={index} className="specialty-tag">{specialty}</span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Clients Section */}
-      <section className="clients-section">
-        <div className="section-container">
-          <h2 className="section-title centered">Startups Scaling with Simplilearn.ai</h2>
-          <div className="clients-grid">
-            {clientLogos.map((client) => (
-              <div key={client.id} className="client-logo">
-                <div className="logo-placeholder">{client.logo}</div>
-                <span className="client-name">{client.name}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Contact Section */}
-      <section id="contact" className="contact-section">
-        <div className="section-container">
-          <div className="contact-content">
-            <div className="contact-info">
-              <h2 className="section-title">Let's Build Your AI Future</h2>
-              <p className="body-large">
-                Ready to accelerate your AI journey? Tell us about your project and we'll match you with the perfect pod.
-              </p>
-              <div className="contact-details">
-                <div className="contact-item">
-                  <Mail size={24} />
-                  <span>contact@simplilearn.ai</span>
-                </div>
-                <div className="social-links">
-                  <a href="#" className="social-link"><Linkedin size={28} /></a>
-                  <a href="#" className="social-link"><Twitter size={28} /></a>
-                </div>
-              </div>
-            </div>
-            <form className="contact-form" onSubmit={handleSubmit}>
-              <div className="form-group">
-                <label htmlFor="name">Name *</label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  required
-                  className="form-input"
-                />
-              </div>
-              <div className="form-group">
-                <label htmlFor="email">Email *</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  required
-                  className="form-input"
-                />
-              </div>
-              <div className="form-group">
-                <label htmlFor="company">Company *</label>
-                <input
-                  type="text"
-                  id="company"
-                  name="company"
-                  value={formData.company}
-                  onChange={handleChange}
-                  required
-                  className="form-input"
-                />
-              </div>
-              <div className="form-group">
-                <label htmlFor="projectType">Project Type *</label>
-                <select
-                  id="projectType"
-                  name="projectType"
-                  value={formData.projectType}
-                  onChange={handleChange}
-                  required
-                  className="form-input"
-                >
-                  <option value="">Select a pod type</option>
-                  <option value="data">Data Science Pod</option>
-                  <option value="ml">ML Engineering Pod</option>
-                  <option value="genai">Generative AI Pod</option>
-                  <option value="cv">Computer Vision Pod</option>
-                  <option value="fullstack">Full-stack AI Pod</option>
-                </select>
-              </div>
-              <div className="form-group">
-                <label htmlFor="duration">Duration *</label>
-                <input
-                  type="text"
-                  id="duration"
-                  name="duration"
-                  value={formData.duration}
-                  onChange={handleChange}
-                  placeholder="e.g., 6-8 weeks"
-                  required
-                  className="form-input"
-                />
-              </div>
-              <button type="submit" className="btn-primary submit-btn">
-                Submit Request
+          <div className="cta-content">
+            <h2 className="section-title centered">Your AI Career Journey Starts Today</h2>
+            <p className="section-subtitle">
+              The future belongs to those who adapt. Don't wait for disruption—create your own transformation.
+            </p>
+            <div className="cta-buttons">
+              <button className="btn-primary">
+                Start Your AIQ Assessment
                 <ChevronRight size={20} />
               </button>
-            </form>
+              <button className="btn-secondary">
+                Join Next Masterclass • ₹99
+                <ChevronRight size={20} />
+              </button>
+            </div>
+            <div className="cta-features">
+              <div className="cta-feature">✓ Free AIQ Assessment</div>
+              <div className="cta-feature">✓ Instant results</div>
+              <div className="cta-feature">✓ No commitment</div>
+              <div className="cta-feature">✓ Expert guidance</div>
+            </div>
           </div>
         </div>
       </section>
@@ -420,8 +349,45 @@ const Home = () => {
       {/* Footer */}
       <footer className="footer">
         <div className="footer-content">
-          <p className="footer-tagline">Let's co-build your AI future.</p>
-          <p className="footer-copyright">© 2025 Simplilearn.ai. All rights reserved.</p>
+          <div className="footer-main">
+            <div className="footer-brand">
+              <div className="logo-section">
+                <Zap className="logo-icon" size={32} />
+                <span className="logo-text">Simplilearn.ai</span>
+              </div>
+              <p className="footer-tagline">Making careers AI-proof, one professional at a time.</p>
+            </div>
+            <div className="footer-links">
+              <div className="footer-column">
+                <h4>Get Started</h4>
+                <a href="#aiq">Measure Your AIQ</a>
+                <a href="#masterclasses">Live Masterclasses</a>
+                <a href="#programs">Browse Programs</a>
+                <a href="#community">Join Community</a>
+              </div>
+              <div className="footer-column">
+                <h4>Learn</h4>
+                <a href="#">AI Insights</a>
+                <a href="#">Articles</a>
+                <a href="#">Videos</a>
+                <a href="#">AI News</a>
+              </div>
+              <div className="footer-column">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Our Vision</a>
+                <a href="#">Contact</a>
+              </div>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            <p className="footer-copyright">© 2025 Simplilearn.ai. All rights reserved.</p>
+            <div className="footer-legal">
+              <a href="#">Privacy</a>
+              <a href="#">Terms</a>
+              <a href="#">Cookies</a>
+            </div>
+          </div>
         </div>
       </footer>
     </div>
