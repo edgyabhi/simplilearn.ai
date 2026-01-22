@@ -332,7 +332,7 @@ const Home = () => {
               <div className="contact-details">
                 <div className="contact-item">
                   <Mail size={24} />
-                  <span>contact@indovationlab.ai</span>
+                  <span>contact@simplilearn.ai</span>
                 </div>
                 <div className="social-links">
                   <a href="#" className="social-link"><Linkedin size={28} /></a>
