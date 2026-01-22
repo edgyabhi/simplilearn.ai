@@ -111,7 +111,7 @@ const Home = () => {
               <span className="hero-title-accent"> Instantly.</span>
             </h1>
             <p className="hero-subtitle">
-              Indovation Lab empowers tech startups with on-demand AI pods — pre-built expert teams ready to execute, innovate, and scale.
+              Simplilearn.ai empowers tech startups with on-demand AI pods — pre-built expert teams ready to execute, innovate, and scale.
             </p>
             <div className="hero-cta">
               <button className="btn-primary" onClick={scrollToContact}>
