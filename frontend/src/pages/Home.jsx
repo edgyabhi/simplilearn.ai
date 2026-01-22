@@ -72,7 +72,7 @@ const Home = () => {
         <div className="header-content">
           <div className="logo-section">
             <img 
-              src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/t35vkaae_Simplilearn-Logo.png" 
+              src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/ujqro9f8_ai%20%281%29.png" 
               alt="Simplilearn.ai" 
               className="logo-image"
             />
