@@ -734,6 +734,25 @@ body {
   margin-bottom: 32px;
 }
 
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.author-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--brand-primary);
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
 .author-name {
   font-size: 18px;
   font-weight: 600;
