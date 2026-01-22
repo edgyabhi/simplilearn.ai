@@ -143,7 +143,7 @@ const Home = () => {
                 We simplify AI hiring for startups. No more sourcing, recruitment, or HR hassles — just plug in a team that's ready to deliver.
               </p>
               <p className="body-medium">
-                Founded by AI industry veterans, Indovation Lab bridges the gap between fast-moving startups and world-class AI expertise. Our Pod-as-a-Service model lets you scale teams instantly without the overhead.
+                Founded by AI industry veterans, Simplilearn.ai bridges the gap between fast-moving startups and world-class AI expertise. Our Pod-as-a-Service model lets you scale teams instantly without the overhead.
               </p>
               <div className="about-features">
                 <div className="feature-item">
