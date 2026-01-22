@@ -302,8 +302,11 @@ const Home = () => {
                   </div>
                   <p className="testimonial-quote">"{testimonial.quote}"</p>
                   <div className="testimonial-author">
-                    <div className="author-name">{testimonial.name}</div>
-                    <div className="author-role">{testimonial.role}</div>
+                    <img src={testimonial.avatar} alt={testimonial.name} className="author-avatar" />
+                    <div className="author-info">
+                      <div className="author-name">{testimonial.name}</div>
+                      <div className="author-role">{testimonial.role}</div>
+                    </div>
                   </div>
                 </div>
               </div>
