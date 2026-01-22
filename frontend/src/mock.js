@@ -56,7 +56,7 @@ export const testimonials = [
     name: 'Sarah Chen',
     role: 'Co-founder & CTO',
     company: 'DataFlow AI',
-    quote: 'Indovation Lab helped us ship our ML pipeline in half the time. The Pod model is a game-changer for fast-moving startups.',
+    quote: 'Simplilearn.ai helped us ship our ML pipeline in half the time. The Pod model is a game-changer for fast-moving startups.',
     avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2'
   },
   {
