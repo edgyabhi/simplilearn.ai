@@ -119,21 +119,24 @@ export const testimonials = [
     name: 'Ananya Reddy',
     role: 'Marketing Manager → AI PM',
     quote: 'The AIQ assessment changed my entire approach. Within 3 months, I transitioned to an AI Product Manager role with a 60% salary jump.',
-    rating: 5
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1685760259914-ee8d2c92d2e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHN8ZW58MHx8fHwxNzY5MDgxNTI0fDA&ixlib=rb-4.1.0&q=85'
   },
   {
     id: 2,
     name: 'Vikram Shah',
     role: 'Sales Professional → AI Consultant',
     quote: "Started with a ₹99 masterclass, now I'm running my own AI consulting practice. The support is unmatched.",
-    rating: 5
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1659353221237-6a1cfb73fd90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwYnVzaW5lc3MlMjBwb3J0cmFpdHN8ZW58MHx8fHwxNzY5MDgxNTMxfDA&ixlib=rb-4.1.0&q=85'
   },
   {
     id: 3,
     name: 'Meera Kapoor',
     role: 'Developer → Gen AI Engineer',
     quote: 'From feeling lost about AI to building production LLM systems in 4 months. This is career education done right.',
-    rating: 5
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHN8ZW58MHx8fHwxNzY5MDgxNTI0fDA&ixlib=rb-4.1.0&q=85'
   }
 ];
 
