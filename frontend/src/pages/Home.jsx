@@ -308,7 +308,7 @@ const Home = () => {
       {/* Clients Section */}
       <section className="clients-section">
         <div className="section-container">
-          <h2 className="section-title centered">Startups Scaling with Indovation</h2>
+          <h2 className="section-title centered">Startups Scaling with Simplilearn.ai</h2>
           <div className="clients-grid">
             {clientLogos.map((client) => (
               <div key={client.id} className="client-logo">
