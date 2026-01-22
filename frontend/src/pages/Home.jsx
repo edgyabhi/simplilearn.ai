@@ -359,7 +359,7 @@ const Home = () => {
             <div className="footer-brand">
               <div className="logo-section">
                 <img 
-                  src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/05eufqbt_ai%20%281%29.png" 
+                  src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/t35vkaae_Simplilearn-Logo.png" 
                   alt="Simplilearn.ai" 
                   className="logo-image"
                 />
