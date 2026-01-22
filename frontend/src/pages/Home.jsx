@@ -421,7 +421,7 @@ const Home = () => {
       <footer className="footer">
         <div className="footer-content">
           <p className="footer-tagline">Let's co-build your AI future.</p>
-          <p className="footer-copyright">© 2025 Indovation Lab. All rights reserved.</p>
+          <p className="footer-copyright">© 2025 Simplilearn.ai. All rights reserved.</p>
         </div>
       </footer>
     </div>
