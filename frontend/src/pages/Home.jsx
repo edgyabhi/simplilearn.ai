@@ -355,8 +355,11 @@ const Home = () => {
           <div className="footer-main">
             <div className="footer-brand">
               <div className="logo-section">
-                <Zap className="logo-icon" size={32} />
-                <span className="logo-text">Simplilearn.ai</span>
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/05eufqbt_ai%20%281%29.png" 
+                  alt="Simplilearn.ai" 
+                  className="logo-image"
+                />
               </div>
               <p className="footer-tagline">Making careers AI-proof, one professional at a time.</p>
             </div>
