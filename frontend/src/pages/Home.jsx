@@ -200,6 +200,12 @@ const Home = () => {
           <p className="section-subtitle">
             2-hour immersive sessions with industry leaders. Build, learn, and ask questions in real-time.
           </p>
+          <div className="masterclass-hero-image">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/cphd0ogc_ChatGPT%20Image%20Jan%2022%2C%202026%2C%2005_44_49%20PM.png" 
+              alt="AI Learning Community" 
+            />
+          </div>
           <div className="masterclasses-grid">
             {masterclasses.map((masterclass) => (
               <div key={masterclass.id} className="masterclass-card">
