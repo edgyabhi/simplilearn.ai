@@ -461,6 +461,22 @@ body {
   background: var(--bg-primary);
 }
 
+.masterclass-hero-image {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  border-radius: 0px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.masterclass-hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
 .masterclasses-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
