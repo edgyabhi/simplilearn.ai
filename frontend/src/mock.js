@@ -64,7 +64,7 @@ export const testimonials = [
     name: 'Marcus Johnson',
     role: 'CEO',
     company: 'VisionTech Labs',
-    quote: 'We needed a computer vision team yesterday. Indovation delivered a fully functional pod in 48 hours. Exceptional quality.',
+    quote: 'We needed a computer vision team yesterday. Simplilearn.ai delivered a fully functional pod in 48 hours. Exceptional quality.',
     avatar: 'https://images.unsplash.com/photo-1560250097-0b93528c311a'
   },
   {
