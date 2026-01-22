@@ -71,8 +71,11 @@ const Home = () => {
       <header className="dark-header">
         <div className="header-content">
           <div className="logo-section">
-            <Zap className="logo-icon" size={32} />
-            <span className="logo-text">Simplilearn.ai</span>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/05eufqbt_ai%20%281%29.png" 
+              alt="Simplilearn.ai" 
+              className="logo-image"
+            />
           </div>
           <nav className="dark-nav">
             <a href="#aiq" className="dark-nav-link">AIQ Assessment</a>
