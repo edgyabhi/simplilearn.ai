@@ -87,7 +87,7 @@ const Home = () => {
         <div className="header-content">
           <div className="logo-section">
             <Zap className="logo-icon" size={32} />
-            <span className="logo-text">Indovation Lab</span>
+            <span className="logo-text">Simplilearn.ai</span>
           </div>
           <nav className="dark-nav">
             <a href="#about" className="dark-nav-link">About</a>
