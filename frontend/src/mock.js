@@ -72,7 +72,7 @@ export const testimonials = [
     name: 'Priya Sharma',
     role: 'Head of Product',
     company: 'Neural Innovations',
-    quote: 'The flexibility to scale up or down without HR overhead is exactly what we needed. Indovation pods integrate seamlessly.',
+    quote: 'The flexibility to scale up or down without HR overhead is exactly what we needed. Simplilearn.ai pods integrate seamlessly.',
     avatar: 'https://images.unsplash.com/photo-1611432579402-7037e3e2c1e4'
   }
 ];
