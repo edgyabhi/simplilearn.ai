@@ -63,6 +63,24 @@ const Home = () => {
     return () => observer.disconnect();
   }, [hasAnimated]);
 
+  // Animate career shift cards on scroll
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting && !careerCardsVisible) {
+          setCareerCardsVisible(true);
+        }
+      },
+      { threshold: 0.2 }
+    );
+
+    if (careerShiftRef.current) {
+      observer.observe(careerShiftRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, [careerCardsVisible]);
+
   const scrollToSection = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
   };
