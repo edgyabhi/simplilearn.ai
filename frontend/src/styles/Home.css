@@ -100,7 +100,7 @@ body {
 }
 
 .dark-nav-link {
-  color: var(--text-muted);
+  color: var(--brand-orange);
   text-decoration: none;
   font-size: 16px;
   font-weight: 400;
