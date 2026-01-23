@@ -351,7 +351,7 @@ const Home = () => {
                 <ChevronRight size={20} />
               </button>
               <button className="btn-secondary">
-                Join Next Masterclass • ₹99
+                Join Live Masterclass
                 <ChevronRight size={20} />
               </button>
             </div>
