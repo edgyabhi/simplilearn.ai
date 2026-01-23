@@ -138,6 +138,44 @@ body {
   box-shadow: 0 8px 24px rgba(0, 255, 209, 0.3);
 }
 
+.btn-primary-highlighted {
+  background: var(--brand-primary);
+  color: #000000;
+  border: none;
+  border-radius: 0px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+  min-height: 48px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  line-height: 1.2;
+  letter-spacing: 0;
+  box-shadow: 0 0 20px rgba(0, 255, 209, 0.4);
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(0, 255, 209, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(0, 255, 209, 0.6);
+  }
+}
+
+.btn-primary-highlighted:hover {
+  background: #FFFFFF;
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 255, 209, 0.5);
+}
+
 .btn-secondary {
   background: rgba(255, 255, 255, 0.1);
   color: #FFFFFF;
