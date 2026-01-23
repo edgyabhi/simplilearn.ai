@@ -92,6 +92,12 @@ body {
   gap: 32px;
 }
 
+.header-cta-buttons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
 .dark-nav-link {
   color: var(--text-muted);
   text-decoration: none;
