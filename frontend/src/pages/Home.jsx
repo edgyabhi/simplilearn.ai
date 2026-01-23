@@ -190,7 +190,7 @@ const Home = () => {
             </div>
 
             {/* Card 3: Exponential Opportunity */}
-            <div className="feature-card opportunity-card">
+            <div className={`feature-card opportunity-card ${careerCardsVisible ? 'visible' : ''}`}>
               <div className="feature-icon-container">
                 <svg className="feature-icon-svg opportunity-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M8 40 L16 28 L24 32 L32 16 L40 20" stroke="#00FFD1" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="opportunity-path"/>
