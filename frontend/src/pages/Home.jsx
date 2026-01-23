@@ -109,12 +109,12 @@ const Home = () => {
               AI won't replace you. Someone using AI will. Transform your career for the intelligence era with personalized assessments, live masterclasses, and expert guidance.
             </p>
             <div className="hero-cta">
-              <button className="btn-primary" onClick={() => scrollToSection('aiq')}>
+              <button className="btn-primary-orange" onClick={() => scrollToSection('aiq')}>
                 Measure Your AIQ
                 <ChevronRight size={20} />
               </button>
-              <button className="btn-secondary" onClick={() => scrollToSection('masterclasses')}>
-                Join Live Masterclass • ₹99
+              <button className="btn-primary-blue" onClick={() => scrollToSection('masterclasses')}>
+                Join Live Masterclass
                 <ChevronRight size={20} />
               </button>
             </div>
