@@ -98,7 +98,7 @@ const Home = () => {
       </header>
 
       {/* Hero Section */}
-      <section className="hero-section">
+      <section id="hero" className="hero-section">
         <div className="hero-grid">
           <div className="hero-content">
             <h1 className="hero-title">
