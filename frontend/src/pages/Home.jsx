@@ -89,7 +89,7 @@ const Home = () => {
                 <ChevronRight size={20} />
               </button>
               <button className="btn-primary-highlighted" onClick={() => scrollToSection('masterclasses')}>
-                Join Masterclass • ₹99
+                Join Live Masterclass
                 <ChevronRight size={20} />
               </button>
             </div>
