@@ -17,7 +17,9 @@ const Home = () => {
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
   const [animatedStats, setAnimatedStats] = useState([0, 0, 0]);
   const statsRef = useRef(null);
+  const careerShiftRef = useRef(null);
   const [hasAnimated, setHasAnimated] = useState(false);
+  const [careerCardsVisible, setCareerCardsVisible] = useState(false);
 
   // Auto-rotate testimonials
   useEffect(() => {
