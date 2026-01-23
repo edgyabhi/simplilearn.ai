@@ -385,7 +385,7 @@ body {
 /* AIQ Section */
 .aiq-section {
   padding: 100px 0;
-  background: var(--bg-primary);
+  background: var(--bg-secondary);
 }
 
 .aiq-grid {
