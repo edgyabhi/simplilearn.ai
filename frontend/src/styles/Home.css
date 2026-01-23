@@ -595,7 +595,7 @@ body {
 /* Programs Section */
 .programs-section {
   padding: 100px 0;
-  background: var(--bg-primary);
+  background: var(--bg-secondary);
 }
 
 .programs-grid {
