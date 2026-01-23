@@ -1,7 +1,7 @@
 :root {
   /* Dark Theme Colors */
   --bg-primary: #000000;
-  --bg-secondary: #0a0a0a;
+  --bg-secondary: #1a1a1a;
   --bg-overlay: rgba(255, 255, 255, 0.1);
   
   --text-primary: #FFFFFF;
@@ -14,6 +14,7 @@
   --brand-primary: #00FFD1;
   --brand-hover: rgba(0, 255, 209, 0.1);
   --brand-active: #6FD2C0;
+  --brand-orange: #FF8C42;
 }
 
 * {
