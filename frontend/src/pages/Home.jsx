@@ -209,7 +209,7 @@ const Home = () => {
           </p>
           <div className="masterclass-hero-image">
             <img 
-              src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/cphd0ogc_ChatGPT%20Image%20Jan%2022%2C%202026%2C%2005_44_49%20PM.png" 
+              src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/7w6e55d1_ChatGPT%20Image%20Jan%2023%2C%202026%2C%2012_53_32%20PM.png" 
               alt="AI Learning Community" 
             />
           </div>
