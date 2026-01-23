@@ -306,6 +306,9 @@ const Home = () => {
                 <div className="program-duration">{program.duration}</div>
                 <h3 className="program-title">{program.title}</h3>
                 <p className="program-description">{program.description}</p>
+                <div className="program-image">
+                  <img src={program.image} alt={program.title} />
+                </div>
                 <ul className="program-features">
                   {program.features.map((feature, index) => (
                     <li key={index}>{feature}</li>
