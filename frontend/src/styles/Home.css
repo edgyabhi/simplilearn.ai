@@ -214,6 +214,7 @@ body {
   display: flex;
   align-items: center;
   overflow: hidden;
+  background: var(--bg-secondary);
 }
 
 .hero-background {
