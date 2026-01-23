@@ -392,6 +392,32 @@ body {
   border: 1px solid var(--border-subtle);
   padding: 40px;
   transition: all 0.4s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.feature-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.feature-card:nth-child(1).visible {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.feature-card:nth-child(2).visible {
+  animation: fadeInUp 0.6s ease 0.12s forwards;
+}
+
+.feature-card:nth-child(3).visible {
+  animation: fadeInUp 0.6s ease 0.24s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .feature-card:hover {
@@ -400,9 +426,189 @@ body {
   transform: translateY(-8px);
 }
 
-.feature-icon {
-  color: var(--brand-primary);
+.feature-icon-container {
   margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-icon-svg {
+  width: 48px;
+  height: 48px;
+}
+
+/* Card 1: Career Anxiety - Unstable Signal */
+.anxiety-card .anxiety-icon {
+  animation: anxietyDrift 4s ease-in-out infinite, anxietyBreathe 3s ease-in-out infinite;
+}
+
+@keyframes anxietyDrift {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(1px, -1px); }
+  50% { transform: translate(-1px, 1px); }
+  75% { transform: translate(1px, 1px); }
+}
+
+@keyframes anxietyBreathe {
+  0%, 100% { opacity: 0.85; }
+  50% { opacity: 1; }
+}
+
+.anxiety-hand {
+  animation: anxietyFlicker 5s ease-in-out infinite;
+}
+
+@keyframes anxietyFlicker {
+  0%, 90%, 100% { opacity: 1; }
+  93%, 97% { opacity: 0.6; }
+  95% { opacity: 1; }
+}
+
+.anxiety-circle {
+  filter: drop-shadow(0 0 4px rgba(0, 255, 209, 0.3));
+  animation: anxietyGlow 3s ease-in-out infinite;
+}
+
+@keyframes anxietyGlow {
+  0%, 100% { filter: drop-shadow(0 0 4px rgba(0, 255, 209, 0.3)); }
+  50% { filter: drop-shadow(0 0 8px rgba(0, 255, 209, 0.5)); }
+}
+
+.anxiety-card:hover .anxiety-icon {
+  animation: none;
+  transform: translate(0, 0);
+  opacity: 1;
+}
+
+.anxiety-card:hover .anxiety-circle {
+  filter: drop-shadow(0 0 12px rgba(0, 255, 209, 0.6));
+}
+
+/* Card 2: Rapid Disruption - Energy Sweep */
+.disruption-card .disruption-line {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: disruptionSweep 5s ease-in-out infinite;
+}
+
+@keyframes disruptionSweep {
+  0%, 70%, 100% {
+    stroke-dashoffset: 80;
+  }
+  75%, 95% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.disruption-card .disruption-outer {
+  animation: disruptionPulse 5s ease-in-out infinite;
+}
+
+@keyframes disruptionPulse {
+  0%, 70%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  75% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+  95% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+}
+
+.disruption-card:hover .disruption-line {
+  animation: disruptionSweepQuick 0.4s ease-out;
+  filter: drop-shadow(0 0 8px rgba(0, 255, 209, 0.6));
+}
+
+@keyframes disruptionSweepQuick {
+  from {
+    stroke-dashoffset: 80;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.disruption-card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* Card 3: Exponential Opportunity - Ascent Loop */
+.opportunity-card .opportunity-path {
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+  animation: opportunityDraw 6s ease-in-out infinite;
+}
+
+@keyframes opportunityDraw {
+  0%, 100% {
+    stroke-dashoffset: 120;
+  }
+  50%, 90% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.opportunity-card .opportunity-node-1 {
+  animation: opportunityRise 6s ease-in-out infinite 0.3s;
+}
+
+.opportunity-card .opportunity-node-2 {
+  animation: opportunityRise 6s ease-in-out infinite 0.6s;
+}
+
+.opportunity-card .opportunity-node-3 {
+  animation: opportunityRise 6s ease-in-out infinite 0.9s;
+}
+
+.opportunity-card .opportunity-node-4 {
+  animation: opportunityRise 6s ease-in-out infinite 1.2s;
+}
+
+@keyframes opportunityRise {
+  0%, 100% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  20%, 90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.opportunity-card .opportunity-arrow {
+  opacity: 0;
+  animation: opportunityArrowFade 6s ease-in-out infinite;
+}
+
+@keyframes opportunityArrowFade {
+  0%, 40%, 100% {
+    opacity: 0;
+  }
+  50%, 90% {
+    opacity: 1;
+  }
+}
+
+.opportunity-card .opportunity-icon {
+  filter: drop-shadow(0 -2px 8px rgba(0, 255, 209, 0.2));
+}
+
+.opportunity-card:hover {
+  transform: translateY(-8px) scale(1.03);
+}
+
+.opportunity-card:hover .opportunity-icon {
+  filter: drop-shadow(0 -4px 12px rgba(0, 255, 209, 0.4));
+}
+
+.opportunity-card:hover .opportunity-path {
+  stroke-width: 2.5;
 }
 
 .feature-title {
