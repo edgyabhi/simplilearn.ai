@@ -55,6 +55,7 @@ export const programs = [
     duration: '4-6 WEEKS',
     title: 'AI Sprints',
     description: 'Fast, focused skill-building',
+    image: 'https://images.unsplash.com/photo-1549925245-f20a1bac6454?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxBSSUyMGJyYWluJTIwbmV1cmFsfGVufDB8fHx8MTc2OTE3MTExOHww&ixlib=rb-4.1.0&q=85',
     features: ['ChatGPT Mastery', 'AI for Marketing', 'AI Agents Bootcamp'],
     price: '₹9,999',
     ctaText: 'Explore Sprints'
@@ -64,18 +65,20 @@ export const programs = [
     duration: '3-6 MONTHS',
     title: 'Career Programs',
     description: 'Complete career transformation',
+    image: 'https://images.pexels.com/photos/8728245/pexels-photo-8728245.jpeg',
     features: ['AI Product Manager', 'AI Engineer', 'Gen AI Developer'],
     price: '₹49,999',
     ctaText: 'View Career Tracks'
   },
   {
     id: 3,
-    duration: '6-12 MONTHS',
-    title: 'Flagship Programs',
+    duration: '3-6 MONTHS',
+    title: 'Top Rated University Programs',
     description: 'Industry leadership track',
-    features: ['AI & ML Certification', 'Executive AI Program', 'Full Stack AI'],
-    price: '₹99,999',
-    ctaText: 'View Flagship'
+    image: 'https://images.pexels.com/photos/5212687/pexels-photo-5212687.jpeg',
+    features: ['Microsoft Applied Gen AI', 'Microsoft Applied Agentic AI', 'IIT-Delhi Applied AI'],
+    price: '₹1,95,000',
+    ctaText: 'View University Programs'
   }
 ];
 
