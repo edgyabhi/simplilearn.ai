@@ -149,7 +149,7 @@ const Home = () => {
       </section>
 
       {/* Career Shift Section */}
-      <section className="career-shift-section">
+      <section className="career-shift-section" ref={careerShiftRef}>
         <div className="section-container">
           <h2 className="section-title centered">The Career Shift is Already Happening</h2>
           <p className="section-subtitle">
@@ -157,7 +157,7 @@ const Home = () => {
           </p>
           <div className="features-grid">
             {/* Card 1: Career Anxiety */}
-            <div className="feature-card anxiety-card">
+            <div className={`feature-card anxiety-card ${careerCardsVisible ? 'visible' : ''}`}>
               <div className="feature-icon-container">
                 <svg className="feature-icon-svg anxiety-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <circle cx="24" cy="24" r="20" stroke="#00FFD1" strokeWidth="2" className="anxiety-circle"/>
