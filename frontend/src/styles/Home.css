@@ -178,6 +178,60 @@ body {
   box-shadow: 0 8px 30px rgba(0, 255, 209, 0.5);
 }
 
+.btn-primary-orange {
+  background: var(--brand-orange);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 0px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+  min-height: 48px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.btn-primary-orange:hover {
+  background: rgba(255, 140, 66, 0.2);
+  color: var(--brand-orange);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 140, 66, 0.3);
+}
+
+.btn-primary-blue {
+  background: var(--brand-blue);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 0px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+  min-height: 48px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.btn-primary-blue:hover {
+  background: rgba(0, 163, 224, 0.2);
+  color: var(--brand-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 163, 224, 0.3);
+}
+
 .btn-secondary {
   background: rgba(255, 255, 255, 0.1);
   color: #FFFFFF;
