@@ -171,7 +171,7 @@ const Home = () => {
             </div>
 
             {/* Card 2: Rapid Disruption */}
-            <div className="feature-card disruption-card">
+            <div className={`feature-card disruption-card ${careerCardsVisible ? 'visible' : ''}`}>
               <div className="feature-icon-container">
                 <svg className="feature-icon-svg disruption-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M8 24H18L22 14L26 34L30 24H40" stroke="#00FFD1" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="disruption-line"/>
