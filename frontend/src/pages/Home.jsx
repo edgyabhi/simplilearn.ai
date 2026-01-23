@@ -136,13 +136,54 @@ const Home = () => {
             AI isn't coming. It's here. And it's reshaping every role, every industry, every career path.
           </p>
           <div className="features-grid">
-            {careerShiftFeatures.map((feature) => (
-              <div key={feature.id} className="feature-card">
-                <AlertCircle size={40} className="feature-icon" />
-                <h3 className="feature-title">{feature.title}</h3>
-                <p className="feature-description">{feature.description}</p>
+            {/* Card 1: Career Anxiety */}
+            <div className="feature-card anxiety-card">
+              <div className="feature-icon-container">
+                <svg className="feature-icon-svg anxiety-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="24" r="20" stroke="#00FFD1" strokeWidth="2" className="anxiety-circle"/>
+                  <path d="M24 14V24L30 30" stroke="#00FFD1" strokeWidth="2" strokeLinecap="round" className="anxiety-hand"/>
+                  <circle cx="24" cy="24" r="2" fill="#00FFD1" className="anxiety-center"/>
+                  <path d="M16 16L18 18M32 16L30 18M16 32L18 30M32 32L30 30" stroke="#00FFD1" strokeWidth="2" strokeLinecap="round" opacity="0.6" className="anxiety-marks"/>
+                </svg>
               </div>
-            ))}
+              <h3 className="feature-title">Career Anxiety</h3>
+              <p className="feature-description">75% of professionals worry AI will impact their job. The question isn't if, but when and how.</p>
+            </div>
+
+            {/* Card 2: Rapid Disruption */}
+            <div className="feature-card disruption-card">
+              <div className="feature-icon-container">
+                <svg className="feature-icon-svg disruption-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 24H18L22 14L26 34L30 24H40" stroke="#00FFD1" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="disruption-line"/>
+                  <circle cx="24" cy="24" r="22" stroke="#00FFD1" strokeWidth="1" opacity="0.3" className="disruption-outer"/>
+                  <defs>
+                    <linearGradient id="sweepGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stopColor="#00FFD1" stopOpacity="0"/>
+                      <stop offset="50%" stopColor="#00FFD1" stopOpacity="1"/>
+                      <stop offset="100%" stopColor="#00FFD1" stopOpacity="0"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <h3 className="feature-title">Rapid Disruption</h3>
+              <p className="feature-description">AI tools are replacing tasks and automating jobs. Skills have a half-life of 2.5 years.</p>
+            </div>
+
+            {/* Card 3: Exponential Opportunity */}
+            <div className="feature-card opportunity-card">
+              <div className="feature-icon-container">
+                <svg className="feature-icon-svg opportunity-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 40 L16 28 L24 32 L32 16 L40 20" stroke="#00FFD1" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="opportunity-path"/>
+                  <circle cx="16" cy="28" r="3" fill="#00FFD1" opacity="0.6" className="opportunity-node-1"/>
+                  <circle cx="24" cy="32" r="3" fill="#00FFD1" opacity="0.7" className="opportunity-node-2"/>
+                  <circle cx="32" cy="16" r="3" fill="#00FFD1" opacity="0.8" className="opportunity-node-3"/>
+                  <circle cx="40" cy="20" r="3" fill="#00FFD1" className="opportunity-node-4"/>
+                  <path d="M32 16L36 12L40 8" stroke="#00FFD1" strokeWidth="2" strokeLinecap="round" className="opportunity-arrow"/>
+                </svg>
+              </div>
+              <h3 className="feature-title">Exponential Opportunity</h3>
+              <p className="feature-description">Early adopters are 10x more productive. AI-savvy professionals command 40% higher salaries.</p>
+            </div>
           </div>
           <div className="choice-section">
             <p className="choice-heading">The choice is simple:</p>
