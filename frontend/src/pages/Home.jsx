@@ -78,14 +78,21 @@ const Home = () => {
             />
           </div>
           <nav className="dark-nav">
+            <a href="#" onClick={() => scrollToSection('hero')} className="dark-nav-link">Home</a>
             <a href="#aiq" className="dark-nav-link">AIQ Assessment</a>
             <a href="#masterclasses" className="dark-nav-link">Masterclasses</a>
             <a href="#programs" className="dark-nav-link">Programs</a>
             <a href="#community" className="dark-nav-link">Community</a>
-            <button className="btn-primary" onClick={() => scrollToSection('aiq')}>
-              Measure Your AIQ
-              <ChevronRight size={20} />
-            </button>
+            <div className="header-cta-buttons">
+              <button className="btn-primary" onClick={() => scrollToSection('aiq')}>
+                Measure Your AIQ
+                <ChevronRight size={20} />
+              </button>
+              <button className="btn-primary-highlighted" onClick={() => scrollToSection('masterclasses')}>
+                Join Masterclass • ₹99
+                <ChevronRight size={20} />
+              </button>
+            </div>
           </nav>
         </div>
       </header>
