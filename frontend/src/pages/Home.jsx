@@ -100,9 +100,10 @@ const Home = () => {
           </div>
           <nav className="dark-nav">
             <a href="#" onClick={() => scrollToSection('hero')} className="dark-nav-link">Home</a>
-            <a href="#aiq" className="dark-nav-link">AIQ Assessment</a>
-            <a href="#masterclasses" className="dark-nav-link">Masterclasses</a>
+            <Link to="/aiq" className="dark-nav-link">AIQ Assessment</Link>
+            <Link to="/masterclasses" className="dark-nav-link">Masterclasses</Link>
             <a href="#programs" className="dark-nav-link">Programs</a>
+            <Link to="/learn" className="dark-nav-link">Learn</Link>
             <a href="#community" className="dark-nav-link">Community</a>
             <div className="header-cta-buttons">
               <button className="btn-primary" onClick={() => scrollToSection('aiq')}>
