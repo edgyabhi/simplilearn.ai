@@ -20,6 +20,9 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
+# Set the db in routes module
+routes.db = db
+
 # Create the main app without a prefix
 app = FastAPI()
 
