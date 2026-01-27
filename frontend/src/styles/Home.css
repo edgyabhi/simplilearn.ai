@@ -1185,33 +1185,65 @@ body {
 
 .footer-main {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
   gap: 60px;
   margin-bottom: 40px;
 }
 
 .footer-brand {
-  max-width: 300px;
+  max-width: 350px;
 }
 
 .footer-tagline {
   font-size: 16px;
   color: var(--text-secondary);
   margin-top: 16px;
+  margin-bottom: 24px;
   line-height: 1.5;
+}
+
+.social-links {
+  display: flex;
+  gap: 16px;
+}
+
+.social-link {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-link:hover {
+  background: var(--brand-primary);
+  color: #000000;
+  border-color: var(--brand-primary);
+  transform: translateY(-2px);
+}
+
+.social-link svg {
+  width: 20px;
+  height: 20px;
 }
 
 .footer-column h4 {
   font-size: 16px;
   font-weight: 600;
   color: var(--text-primary);
-  margin-bottom: 16px;
+  margin-bottom: 20px;
 }
 
 .footer-column a {
   display: block;
   font-size: 14px;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   text-decoration: none;
   margin-bottom: 12px;
   transition: color 0.3s ease;
