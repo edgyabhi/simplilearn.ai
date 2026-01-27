@@ -1,0 +1,472 @@
+/* Learn Page Styles */
+.learn-page {
+  min-height: 100vh;
+  background: #000000;
+  color: #FFFFFF;
+}
+
+/* Header */
+.learn-header {
+  background: rgba(0, 0, 0, 0.95);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 16px 7.6923%;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  backdrop-filter: blur(12px);
+}
+
+/* Hero */
+.learn-hero {
+  padding: 160px 7.6923% 100px;
+  background: #1a1a1a;
+  text-align: center;
+}
+
+.learn-hero-title {
+  font-size: 56px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.learn-hero-subtitle {
+  font-size: 28px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 16px;
+}
+
+.hero-description {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Sections */
+.tools-section,
+.articles-section,
+.funnel-cta-section {
+  padding: 100px 0;
+  background: #000;
+}
+
+.news-section,
+.career-section,
+.final-cta-section {
+  padding: 100px 0;
+  background: #1a1a1a;
+}
+
+/* Newsletter Section - Special */
+.newsletter-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0a3d3d 100%);
+  border-top: 1px solid rgba(0, 255, 209, 0.3);
+  border-bottom: 1px solid rgba(0, 255, 209, 0.3);
+}
+
+.newsletter-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.newsletter-icon {
+  color: #00FFD1;
+  margin-bottom: 24px;
+}
+
+.newsletter-title {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.newsletter-subtitle {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 40px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 16px;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 18px 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #FFF;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.newsletter-input:focus {
+  outline: none;
+  border-color: #00FFD1;
+  background: rgba(0, 255, 209, 0.1);
+}
+
+.btn-subscribe {
+  padding: 18px 32px;
+  background: #00FFD1;
+  color: #000;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-subscribe:hover {
+  background: #6FD2C0;
+}
+
+.btn-subscribe:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.subscription-success {
+  background: rgba(0, 255, 209, 0.2);
+  color: #00FFD1;
+  padding: 20px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.newsletter-note {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 14px;
+}
+
+/* Tools Grid */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 60px;
+}
+
+.tool-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 32px;
+  transition: all 0.3s ease;
+}
+
+.tool-card:hover {
+  background: rgba(0, 255, 209, 0.05);
+  border-color: #00FFD1;
+  transform: translateY(-4px);
+}
+
+.tool-icon {
+  color: #00FFD1;
+  margin-bottom: 16px;
+}
+
+.tool-description {
+  color: rgba(255, 255, 255, 0.7);
+  margin: 12px 0;
+  font-size: 15px;
+}
+
+.tool-for {
+  margin: 16px 0;
+}
+
+.for-badge {
+  background: rgba(0, 255, 209, 0.1);
+  color: #00FFD1;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: #00FFD1;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+/* News Grid */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 60px;
+}
+
+.news-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.news-card:hover {
+  background: rgba(0, 255, 209, 0.05);
+  border-color: #00FFD1;
+}
+
+.news-category {
+  background: rgba(0, 255, 209, 0.1);
+  color: #00FFD1;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.news-time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+/* Articles Grid */
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin-top: 60px;
+}
+
+.article-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 32px;
+  transition: all 0.3s ease;
+}
+
+.article-card:hover {
+  background: rgba(0, 255, 209, 0.05);
+  border-color: #00FFD1;
+}
+
+.article-type {
+  background: #00FFD1;
+  color: #000;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.article-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  margin: 16px 0;
+}
+
+/* Career Grid */
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin-top: 60px;
+}
+
+.career-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 32px;
+  transition: all 0.3s ease;
+}
+
+.career-card:hover {
+  background: rgba(0, 255, 209, 0.05);
+  border-color: #00FFD1;
+}
+
+.career-topic {
+  background: rgba(0, 255, 209, 0.1);
+  color: #00FFD1;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.career-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  margin: 16px 0;
+}
+
+/* Funnel CTA */
+.funnel-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.funnel-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  text-align: center;
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFF;
+  padding: 14px 24px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.btn-secondary:hover {
+  background: #FFF;
+  color: #000;
+}
+
+/* Final CTA */
+.final-cta-title {
+  font-size: 48px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cta-accent {
+  color: #00FFD1;
+}
+
+.final-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Shared Styles */
+.section-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 7.6923%;
+}
+
+.section-title {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.section-title.centered {
+  text-align: center;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 18px;
+  margin-bottom: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-note {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 40px;
+}
+
+.btn-primary,
+.btn-primary-large {
+  background: #00FFD1;
+  color: #000;
+  padding: 14px 24px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-large {
+  padding: 18px 32px;
+  font-size: 18px;
+}
+
+.btn-primary:hover,
+.btn-primary-large:hover {
+  background: #6FD2C0;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .news-grid,
+  .articles-grid,
+  .career-grid,
+  .funnel-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .learn-hero-title,
+  .newsletter-title,
+  .final-cta-title {
+    font-size: 36px;
+  }
+  
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .newsletter-form {
+    flex-direction: column;
+  }
+  
+  .btn-subscribe {
+    width: 100%;
+    justify-content: center;
+  }
+}
