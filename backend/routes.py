@@ -7,16 +7,12 @@ from models import (
     NewsletterSubscription,
     NewsletterSubscriptionCreate
 )
-from motor.motor_asyncio import AsyncIOMotorClient
-import os
 from typing import List
 
 router = APIRouter()
 
-# MongoDB connection
-mongo_url = os.environ['MONGO_URL']
-client = AsyncIOMotorClient(mongo_url)
-db = client[os.environ['DB_NAME']]
+# Import db from server.py
+from server import db
 
 # AIQ Assessment Endpoints
 @router.post("/aiq-assessment", response_model=AIQAssessmentSubmission)
