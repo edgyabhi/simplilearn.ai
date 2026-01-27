@@ -37,7 +37,7 @@ const AIQPage = () => {
   };
 
   return (
-    <div className=\"aiq-page\">
+    <div className="aiq-page">
       {/* Fixed Header */}
       <header className=\"aiq-header\">
         <div className=\"header-content\">
