@@ -1,7 +1,14 @@
-import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Home from './pages/Home';
-import './App.css';
+import { useEffect } from "react";
+import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import axios from "axios";
+import Home from "./pages/Home";
+import AIQPage from "./pages/AIQPage";
+import MasterclassesPage from "./pages/MasterclassesPage";
+import LearnPage from "./pages/LearnPage";
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
 
 function App() {
   return (
@@ -9,6 +16,9 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/aiq" element={<AIQPage />} />
+          <Route path="/masterclasses" element={<MasterclassesPage />} />
+          <Route path="/learn" element={<LearnPage />} />
         </Routes>
       </BrowserRouter>
     </div>
