@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import Spline from '@splinetool/react-spline';
 import { ChevronRight, Zap, BookOpen, Users, TrendingUp, AlertCircle, Rocket, Star, CheckCircle2 } from 'lucide-react';
 import { 
