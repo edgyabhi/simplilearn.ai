@@ -490,7 +490,7 @@ const Home = () => {
             </div>
           </div>
           <div className="footer-bottom">
-            <p className="footer-copyright">© 2024 Simplilearn.ai. All rights reserved.</p>
+            <p className="footer-copyright">© 2026 Simplilearn.ai. All rights reserved.</p>
             <div className="footer-legal">
               <a href="#">Privacy</a>
               <a href="#">Terms</a>
