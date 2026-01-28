@@ -209,10 +209,68 @@ const AIQPage = () => {
               </ul>
             </div>
             <div className="report-visual">
-              <div className="score-display">
-                <div className="score-number">87</div>
-                <div className="score-label">Your AIQ</div>
-                <div className="score-band">Builder Level</div>
+              <div className="speedometer-container">
+                <svg className="speedometer" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                  {/* Background arc */}
+                  <path
+                    d="M 20 100 A 80 80 0 0 1 180 100"
+                    fill="none"
+                    stroke="rgba(255, 255, 255, 0.1)"
+                    strokeWidth="20"
+                    strokeLinecap="round"
+                  />
+                  {/* Colored segments */}
+                  <path
+                    d="M 20 100 A 80 80 0 0 1 60 40"
+                    fill="none"
+                    stroke="#FF6B6B"
+                    strokeWidth="20"
+                    strokeLinecap="round"
+                  />
+                  <path
+                    d="M 60 40 A 80 80 0 0 1 100 20"
+                    fill="none"
+                    stroke="#FFD93D"
+                    strokeWidth="20"
+                    strokeLinecap="round"
+                  />
+                  <path
+                    d="M 100 20 A 80 80 0 0 1 140 40"
+                    fill="none"
+                    stroke="#6BCF7F"
+                    strokeWidth="20"
+                    strokeLinecap="round"
+                  />
+                  <path
+                    d="M 140 40 A 80 80 0 0 1 180 100"
+                    fill="none"
+                    stroke="#00FFD1"
+                    strokeWidth="20"
+                    strokeLinecap="round"
+                  />
+                  {/* Needle */}
+                  <line
+                    x1="100"
+                    y1="100"
+                    x2="150"
+                    y2="50"
+                    stroke="#00FFD1"
+                    strokeWidth="3"
+                    strokeLinecap="round"
+                  />
+                  {/* Center dot */}
+                  <circle cx="100" cy="100" r="8" fill="#00FFD1" />
+                </svg>
+                <div className="score-display">
+                  <div className="score-number">87</div>
+                  <div className="score-label">Your AIQ</div>
+                  <div className="score-band">Builder Level</div>
+                </div>
+                <div className="speedometer-labels">
+                  <span className="label-left">0</span>
+                  <span className="label-center">50</span>
+                  <span className="label-right">100</span>
+                </div>
               </div>
             </div>
           </div>
