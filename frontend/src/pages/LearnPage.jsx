@@ -24,13 +24,13 @@ const aiTools = [
     name: 'Midjourney', 
     description: 'AI image generation from text prompts', 
     for: 'Designers & Creators',
-    logo: 'https://styles.redditmedia.com/t5_5j2wm/styles/communityIcon_6g1dpcj2jmy81.jpg'
+    logo: 'https://customer-assets.emergentagent.com/job_futurepods/artifacts/fjgg4sve_Midjourney_Emblem.svg'
   },
   { 
     name: 'AutoGen', 
     description: 'Multi-agent framework for building AI systems', 
     for: 'Developers',
-    logo: 'https://microsoft.github.io/autogen/img/ag.svg'
+    logo: 'https://customer-assets.emergentagent.com/job_futurepods/artifacts/hp8x7nuo_autogen%20logo.png'
   },
   { 
     name: 'Cursor', 
