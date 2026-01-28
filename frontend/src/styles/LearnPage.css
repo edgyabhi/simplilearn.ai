@@ -5,18 +5,6 @@
   color: #FFFFFF;
 }
 
-/* Header */
-.learn-header {
-  background: rgba(0, 0, 0, 0.95);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 16px 7.6923%;
-  position: fixed;
-  top: 0;
-  width: 100%;
-  z-index: 100;
-  backdrop-filter: blur(12px);
-}
-
 /* Hero */
 .learn-hero {
   padding: 160px 7.6923% 100px;
