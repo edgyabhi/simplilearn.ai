@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronRight, Mail, TrendingUp, BookOpen, Video, Newspaper } from 'lucide-react';
 import axios from 'axios';
+import Navigation from '../components/Navigation';
 import '../styles/LearnPage.css';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
