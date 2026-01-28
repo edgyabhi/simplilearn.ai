@@ -118,8 +118,8 @@ const LearnPage = () => {
           <div className="tools-grid">
             {aiTools.map((tool, index) => (
               <div key={index} className="tool-card">
-                <div className="tool-icon">
-                  <BookOpen size={32} />
+                <div className="tool-logo-container">
+                  <img src={tool.logo} alt={`${tool.name} logo`} className="tool-logo" />
                 </div>
                 <h3>{tool.name}</h3>
                 <p className="tool-description">{tool.description}</p>
