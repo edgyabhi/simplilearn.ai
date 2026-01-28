@@ -251,22 +251,58 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
+}
+
+.speedometer-container {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+}
+
+.speedometer {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .score-display {
   text-align: center;
+  margin-top: 20px;
 }
 
 .score-number {
-  font-size: 80px;
+  font-size: 64px;
   font-weight: 600;
   color: #00FFD1;
+  line-height: 1;
 }
 
-.score-label,
+.score-label {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 8px;
+}
+
 .score-band {
   font-size: 18px;
-  color: rgba(255, 255, 255, 0.7);
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.speedometer-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 10px;
+  padding: 0 20px;
+}
+
+.speedometer-labels span {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 500;
 }
 
 /* Pathway */
