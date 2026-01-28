@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronRight, Calendar, Clock, Users, Star, ArrowRight, CheckCircle2 } from 'lucide-react';
 import axios from 'axios';
+import Navigation from '../components/Navigation';
 import '../styles/MasterclassesPage.css';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
