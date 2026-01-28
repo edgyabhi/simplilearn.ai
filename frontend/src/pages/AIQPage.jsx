@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronRight, CheckCircle2, AlertCircle, Zap, TrendingUp, Target, ArrowRight } from 'lucide-react';
 import axios from 'axios';
+import Navigation from '../components/Navigation';
 import '../styles/AIQPage.css';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
