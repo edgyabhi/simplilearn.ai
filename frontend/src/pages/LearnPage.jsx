@@ -63,22 +63,8 @@ const LearnPage = () => {
 
   return (
     <div className="learn-page">
-      {/* Fixed Header */}
-      <header className="learn-header">
-        <div className="header-content">
-          <div className="logo-section">
-            <img 
-              src="https://customer-assets.emergentagent.com/job_futurepods/artifacts/ujqro9f8_ai%20%281%29.png" 
-              alt="Simplilearn.ai" 
-              className="logo-image"
-            />
-          </div>
-          <button className="btn-primary" onClick={() => document.getElementById('newsletter')?.scrollIntoView({ behavior: 'smooth' })}>
-            Subscribe to AI Brief
-            <Mail size={20} />
-          </button>
-        </div>
-      </header>
+      {/* Navigation */}
+      <Navigation />
 
       {/* Section 1: Hero */}
       <section className="learn-hero">
