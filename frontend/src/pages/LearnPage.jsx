@@ -8,12 +8,42 @@ const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
 const aiTools = [
-  { name: 'ChatGPT', description: 'Conversational AI for writing, coding, and problem-solving', for: 'Everyone' },
-  { name: 'Claude', description: 'Advanced AI assistant with extended context windows', for: 'Writers & Analysts' },
-  { name: 'Midjourney', description: 'AI image generation from text prompts', for: 'Designers & Creators' },
-  { name: 'AutoGen', description: 'Multi-agent framework for building AI systems', for: 'Developers' },
-  { name: 'Cursor', description: 'AI-powered code editor', for: 'Software Engineers' },
-  { name: 'Notion AI', description: 'AI writing assistant integrated into Notion', for: 'Knowledge Workers' }
+  { 
+    name: 'ChatGPT', 
+    description: 'Conversational AI for writing, coding, and problem-solving', 
+    for: 'Everyone',
+    logo: 'https://cdn.oaistatic.com/_next/static/media/apple-touch-icon.59f2e898.png'
+  },
+  { 
+    name: 'Claude', 
+    description: 'Advanced AI assistant with extended context windows', 
+    for: 'Writers & Analysts',
+    logo: 'https://claude.ai/images/claude_app_icon.png'
+  },
+  { 
+    name: 'Midjourney', 
+    description: 'AI image generation from text prompts', 
+    for: 'Designers & Creators',
+    logo: 'https://styles.redditmedia.com/t5_5j2wm/styles/communityIcon_6g1dpcj2jmy81.jpg'
+  },
+  { 
+    name: 'AutoGen', 
+    description: 'Multi-agent framework for building AI systems', 
+    for: 'Developers',
+    logo: 'https://microsoft.github.io/autogen/img/ag.svg'
+  },
+  { 
+    name: 'Cursor', 
+    description: 'AI-powered code editor', 
+    for: 'Software Engineers',
+    logo: 'https://www.cursor.com/brand/icon.svg'
+  },
+  { 
+    name: 'Notion AI', 
+    description: 'AI writing assistant integrated into Notion', 
+    for: 'Knowledge Workers',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png'
+  }
 ];
 
 const latestNews = [
