@@ -100,7 +100,7 @@ const Home = () => {
           </div>
           <nav className="dark-nav">
             <a href="#" onClick={() => scrollToSection('hero')} className="dark-nav-link">Home</a>
-            <Link to="/aiq" className="dark-nav-link">AIQ Assessment</Link>
+            <Link to="/aiq" className="dark-nav-link">AIQ</Link>
             <Link to="/masterclasses" className="dark-nav-link">Masterclasses</Link>
             <a href="#programs" className="dark-nav-link">Programs</a>
             <Link to="/learn" className="dark-nav-link">Learn</Link>
