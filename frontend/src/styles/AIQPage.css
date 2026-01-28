@@ -242,6 +242,20 @@
   display: block;
 }
 
+.speedometer line {
+  transform-origin: 100px 100px;
+  animation: needle-swing 2s ease-out;
+}
+
+@keyframes needle-swing {
+  0% {
+    transform: rotate(-90deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
 .score-display {
   text-align: center;
   margin-top: 20px;
