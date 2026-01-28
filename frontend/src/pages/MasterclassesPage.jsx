@@ -57,11 +57,24 @@ const MasterclassesPage = () => {
     name: '',
     email: '',
     phone: '',
+    country_code: '+91',
     masterclass_id: '',
     masterclass_title: ''
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showForm, setShowForm] = useState(false);
+  const [showPayment, setShowPayment] = useState(false);
+  const [registrationId, setRegistrationId] = useState(null);
+
+  const countryCodes = [
+    { code: '+91', country: 'India' },
+    { code: '+1', country: 'USA/Canada' },
+    { code: '+44', country: 'UK' },
+    { code: '+61', country: 'Australia' },
+    { code: '+65', country: 'Singapore' },
+    { code: '+971', country: 'UAE' },
+    { code: '+966', country: 'Saudi Arabia' }
+  ];
 
   const handleRegisterClick = (masterclass) => {
     setSelectedMasterclass(masterclass);
@@ -71,6 +84,7 @@ const MasterclassesPage = () => {
       masterclass_title: masterclass.topic
     });
     setShowForm(true);
+    setShowPayment(false);
     setTimeout(() => {
       document.getElementById('registration-form')?.scrollIntoView({ behavior: 'smooth' });
     }, 100);
@@ -84,15 +98,32 @@ const MasterclassesPage = () => {
     e.preventDefault();
     setIsSubmitting(true);
     try {
-      await axios.post(`${API}/masterclass-registration`, formData);
-      alert('Registration successful! You will receive payment details via email.');
-      setFormData({ name: '', email: '', phone: '', masterclass_id: '', masterclass_title: '' });
-      setShowForm(false);
+      const fullPhone = `${formData.country_code}${formData.phone}`;
+      const submissionData = {
+        ...formData,
+        phone: fullPhone
+      };
+      
+      const response = await axios.post(`${API}/masterclass-registration`, submissionData);
+      setRegistrationId(response.data.id);
+      setShowPayment(true);
+      alert('Registration details saved! Please proceed to payment.');
     } catch (error) {
       console.error('Error registering for masterclass:', error);
       alert('Registration failed. Please try again.');
     }
     setIsSubmitting(false);
+  };
+
+  const handlePayment = () => {
+    // Dummy payment simulation
+    alert('Payment Gateway (Dummy): Payment of ₹99 successful!\n\nNote: This is a dummy payment. In production, integrate with Razorpay, Stripe, or other payment gateway.\n\nYour registration is confirmed! You will receive confirmation email shortly.');
+    
+    // Reset form
+    setFormData({ name: '', email: '', phone: '', country_code: '+91', masterclass_id: '', masterclass_title: '' });
+    setShowForm(false);
+    setShowPayment(false);
+    setSelectedMasterclass(null);
   };
 
   return (
